@@ -1,4 +1,4 @@
-# wt-unpack
+<h1 align="center"><img src="docs/title.png" alt="wt-unpack" width="360"></h1>
 
 [![rewrite-bridge on crates.io](https://img.shields.io/crates/v/rewrite-bridge.svg?label=rewrite-bridge)](https://crates.io/crates/rewrite-bridge)
 [![rewrite-bridge docs](https://img.shields.io/docsrs/rewrite-bridge?label=docs.rs)](https://docs.rs/rewrite-bridge)

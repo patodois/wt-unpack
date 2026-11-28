@@ -85,7 +85,9 @@ Beside `src/`:
 
 ## Public files
 
-- Never commit game files, extracted assets, renders, decompiled code or secrets.
+- Never commit game files, extracted assets, renders, decompiled code or secrets. The one exception is
+  `docs/showcase/`: a few JPEG captures of this project's own renderer, chosen by the maintainer for the README.
+  Never a capture of the game itself, never raw assets; do not add to it without the maintainer's decision.
 - The public-tree gate needs Python 3.9+ and Git; run it from the repository root:
   `python3 tools/check_public_tree.py` (checks Git's index, including staged new files).
 - CI checks committed changes with `python3 tools/check_public_tree.py --range BASE..HEAD`.

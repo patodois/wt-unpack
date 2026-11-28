@@ -1,0 +1,2 @@
+# Exceptions to tools/check_public_tree.py, one per line with a reason.
+docs/showcase/tank.jpg max=400000 # README capture of our own renderer, chosen by the maintainer; not a game file

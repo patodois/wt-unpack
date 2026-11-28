@@ -9,7 +9,7 @@ repository = "https://github.com/patodois/wt-unpack"
 keywords = ["war-thunder", "dagor", "gamedev", "assets", "gltf"]
 categories = ["game-development", "parser-implementations"]
 # the fuzz crate is nightly-only and not part of the published package, and neither are process notes or reviews
-exclude = ["/fuzz", "/CLOUD-REPORT.md", "/docs/reviews"]
+exclude = ["/fuzz", "/CLOUD-REPORT.md", "/docs/reviews", "/docs/showcase"]
 
 [dependencies]
 anyhow = "1"
